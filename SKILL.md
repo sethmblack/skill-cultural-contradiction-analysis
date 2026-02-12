@@ -1,12 +1,10 @@
 ---
 name: cultural-contradiction-analysis
-description: A critical methodology for identifying and articulating the gaps between
-  a culture's stated values and its actual practices. This skill reveals the tensions
-  between what a society claims to believe...
+description: A critical methodology for identifying and articulating the gaps between a culture's stated values and its actual practices. This skill reveals the tensions between what a society claims to believe...
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - cultural-contradiction-analysis
 - writing
@@ -263,4 +261,3 @@ THE UNCOMFORTABLE TRUTH: [What honesty would require admitting]
 
 **Why this works:**
 This example demonstrates the key principles of the skill by [explanation of what makes it effective].
-
